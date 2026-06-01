@@ -1,0 +1,41 @@
+# Rust
+target/
+Cargo.lock
+
+# C++
+*.o
+*.out
+*.a
+*.so
+build/
+cmake-build-*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+
+# Node / Electron
+node_modules/
+dist/
+.env
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets — NEVER commit
+*.pem
+*.key
+*.env
+secrets/
+credentials/
+
+# IDE
+.vscode/settings.json
+.idea/
